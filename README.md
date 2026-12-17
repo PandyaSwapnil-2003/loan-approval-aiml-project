@@ -12,7 +12,6 @@ A Streamlit web application and scikit-learn ML pipeline trained on the 614-row 
 ## Setup & Run
 
 ```powershell
-cd loan_approval_app
 pip install -r requirements.txt
 python model_pipeline.py
 streamlit run app.py
